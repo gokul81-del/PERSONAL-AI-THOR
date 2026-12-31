@@ -1,0 +1,6 @@
+{
+  "name": "THOR — Personal Autonomous AI Ecosystem",
+  "description": "Gokul's futuristic 3D personal AI command center featuring Gemini reasoning, Tamil/English/Tanglish voice, computer vision, 15 modular departments, long-term memory, and strict owner-controlled permissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
